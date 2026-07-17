@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario de pedidos | Bakery Buenos Aires</title>
+    <meta
+      name="description"
+      content="Formulario de solicitud de pedidos de Bakery en Buenos Aires. Encarga pan artesanal con 3 dias de antelacion."
+    />
+    <meta property="og:title" content="Formulario de pedidos | Bakery Buenos Aires" />
+    <meta
+      property="og:description"
+      content="Completa tu solicitud de pedido con fecha, horario preferido y notas especiales."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+    <meta name="theme-color" content="#f2e5d5" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="min-h-screen bg-[radial-gradient(circle_at_12%_8%,rgba(191,212,199,0.36),transparent_32%),radial-gradient(circle_at_90%_18%,rgba(220,157,103,0.28),transparent_35%),#faf2e8] font-[Manrope] text-[#1f2120]"
+  >
+    <header class="border-b border-[#e4d7c5] bg-[#faf2e8]/90 backdrop-blur-md">
+      <div class="mx-auto flex max-w-4xl items-center justify-between px-4 py-4 sm:px-6">
+        <p class="text-2xl font-semibold text-[#2f5e4a]">Bakery</p>
+        <nav aria-label="Navegacion de formulario" class="flex items-center gap-3 text-sm">
+          <a href="index.html" class="rounded-full border border-[#2f5e4a] px-4 py-2 font-semibold text-[#2f5e4a] transition hover:bg-[#edf6f0] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]">
+            Volver al inicio
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14">
+      <section class="rounded-3xl border border-[#e8dcca] bg-[#fffaf4] p-6 shadow-sm sm:p-10">
+        <h1 class="font-[Cormorant_Garamond] text-5xl font-semibold leading-tight text-[#263c31]">Solicitud de pedido</h1>
+        <p class="mt-3 max-w-2xl text-sm text-[#3f4341] sm:text-base">
+          Completa este formulario para enviarnos una solicitud. Confirmaremos disponibilidad por WhatsApp o email.
+        </p>
+
+        <form id="order-form" class="mt-8 space-y-7" novalidate>
+          <fieldset class="rounded-2xl border border-[#e3d5c3] bg-white p-5 sm:p-6">
+            <legend class="px-2 font-[Cormorant_Garamond] text-3xl font-semibold text-[#2d4a3b]">Datos de contacto</legend>
+            <div class="mt-4 grid gap-5 sm:grid-cols-2">
+              <div class="sm:col-span-2">
+                <label for="name" class="mb-2 block text-sm font-bold">Nombre completo <span class="text-[#9d2f23]" aria-hidden="true">*</span></label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  required
+                  minlength="2"
+                  autocomplete="name"
+                  class="w-full rounded-xl border border-[#d7cab7] bg-white px-4 py-3 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]"
+                  aria-describedby="name-help name-error"
+                />
+                <p id="name-help" class="mt-1 text-xs text-[#5a5f5d]">Ingresa nombre y apellido para identificar tu pedido.</p>
+                <p id="name-error" class="mt-1 text-xs font-semibold text-[#9d2f23]" aria-live="polite"></p>
+              </div>
+
+              <div>
+                <label for="email" class="mb-2 block text-sm font-bold">Email <span class="text-[#9d2f23]" aria-hidden="true">*</span></label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  required
+                  autocomplete="email"
+                  class="w-full rounded-xl border border-[#d7cab7] bg-white px-4 py-3 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]"
+                  aria-describedby="email-help email-error"
+                />
+                <p id="email-help" class="mt-1 text-xs text-[#5a5f5d]">Te escribiremos para confirmar disponibilidad.</p>
+                <p id="email-error" class="mt-1 text-xs font-semibold text-[#9d2f23]" aria-live="polite"></p>
+              </div>
+
+              <div>
+                <label for="phone" class="mb-2 block text-sm font-bold">Telefono <span class="text-[#9d2f23]" aria-hidden="true">*</span></label>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  required
+                  pattern="[0-9]{7,15}"
+                  autocomplete="tel"
+                  class="w-full rounded-xl border border-[#d7cab7] bg-white px-4 py-3 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]"
+                  aria-describedby="phone-help phone-error"
+                />
+                <p id="phone-help" class="mt-1 text-xs text-[#5a5f5d]">Solo digitos, entre 7 y 15 caracteres.</p>
+                <p id="phone-error" class="mt-1 text-xs font-semibold text-[#9d2f23]" aria-live="polite"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="rounded-2xl border border-[#e3d5c3] bg-white p-5 sm:p-6">
+            <legend class="px-2 font-[Cormorant_Garamond] text-3xl font-semibold text-[#2d4a3b]">Detalles del evento</legend>
+            <div class="mt-4 grid gap-5 sm:grid-cols-2">
+              <div>
+                <label for="event-date" class="mb-2 block text-sm font-bold">Fecha del evento <span class="text-[#9d2f23]" aria-hidden="true">*</span></label>
+                <input
+                  id="event-date"
+                  name="eventDate"
+                  type="date"
+                  required
+                  class="w-full rounded-xl border border-[#d7cab7] bg-white px-4 py-3 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]"
+                  aria-describedby="date-help date-error"
+                />
+                <p id="date-help" class="mt-1 text-xs text-[#5a5f5d]">La fecha debe ser al menos 3 dias desde hoy.</p>
+                <p id="date-error" class="mt-1 text-xs font-semibold text-[#9d2f23]" aria-live="polite"></p>
+              </div>
+
+              <div>
+                <label for="guests" class="mb-2 block text-sm font-bold">Numero de invitados <span class="text-[#9d2f23]" aria-hidden="true">*</span></label>
+                <input
+                  id="guests"
+                  name="guests"
+                  type="number"
+                  min="5"
+                  max="500"
+                  step="1"
+                  required
+                  class="w-full rounded-xl border border-[#d7cab7] bg-white px-4 py-3 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]"
+                  aria-describedby="guests-help guests-error"
+                />
+                <p id="guests-help" class="mt-1 text-xs text-[#5a5f5d]">Debes ingresar un numero entre 5 y 500.</p>
+                <p id="guests-error" class="mt-1 text-xs font-semibold text-[#9d2f23]" aria-live="polite"></p>
+              </div>
+
+              <div>
+                <label for="product" class="mb-2 block text-sm font-bold">Tipo de producto <span class="text-[#9d2f23]" aria-hidden="true">*</span></label>
+                <select
+                  id="product"
+                  name="product"
+                  required
+                  class="w-full rounded-xl border border-[#d7cab7] bg-white px-4 py-3 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]"
+                  aria-describedby="product-help product-error"
+                >
+                  <option value="">Selecciona una opcion</option>
+                  <option value="tarta">Tarta</option>
+                  <option value="caja-catering">Caja de catering</option>
+                  <option value="surtido-pan">Surtido de pan</option>
+                </select>
+                <p id="product-help" class="mt-1 text-xs text-[#5a5f5d]">Elige el formato que necesitas para tu evento.</p>
+                <p id="product-error" class="mt-1 text-xs font-semibold text-[#9d2f23]" aria-live="polite"></p>
+              </div>
+
+              <div>
+                <label for="notes" class="mb-2 block text-sm font-bold">Peticiones especiales</label>
+                <textarea
+                  id="notes"
+                  name="notes"
+                  rows="4"
+                  maxlength="300"
+                  class="w-full rounded-xl border border-[#d7cab7] bg-white px-4 py-3 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]"
+                  aria-describedby="notes-help notes-error"
+                ></textarea>
+                <p id="notes-help" class="mt-1 text-xs text-[#5a5f5d]">Opcional. Maximo 300 caracteres.</p>
+                <p id="notes-error" class="mt-1 text-xs font-semibold text-[#9d2f23]" aria-live="polite"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <div aria-live="polite" id="form-status" class="rounded-2xl bg-[#f6efe5] p-4 text-sm text-[#2f3934]">
+            Completa todos los campos obligatorios para enviar tu solicitud.
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            <button
+              type="submit"
+              class="rounded-full bg-[#2f5e4a] px-7 py-3 text-sm font-extrabold uppercase tracking-wide text-white transition hover:bg-[#244837] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]"
+            >
+              Enviar
+            </button>
+            <button
+              type="reset"
+              class="rounded-full border border-[#2f5e4a] px-7 py-3 text-sm font-bold uppercase tracking-wide text-[#2f5e4a] transition hover:bg-[#edf6f0] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]"
+            >
+              Limpiar
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="border-t border-[#e6d9c9] bg-[#f6ecdf]">
+      <div class="mx-auto flex max-w-4xl flex-col gap-2 px-4 py-6 text-sm sm:px-6 sm:flex-row sm:items-center sm:justify-between">
+        <p>Bakery · Panaderia artesanal en Buenos Aires</p>
+        <a href="mailto:bakery@gmail.com" class="rounded-sm underline decoration-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]">bakery@gmail.com</a>
+      </div>
+    </footer>
+
+    <script src="validation.js"></script>
+  </body>
+</html>

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bakery | Panaderia artesanal en Buenos Aires</title>
+    <meta
+      name="description"
+      content="Bakery, panaderia artesanal en Buenos Aires. Pan de masa madre, pedidos programados y atencion personalizada."
+    />
+    <meta property="og:title" content="Bakery | Panaderia artesanal en Buenos Aires" />
+    <meta
+      property="og:description"
+      content="El mejor pan de la ciudad: masa madre, ingredientes frescos y encargos con antelacion."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+    <meta name="theme-color" content="#f2e5d5" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Bakery",
+        "name": "Bakery",
+        "description": "Panaderia artesanal en Buenos Aires con pedidos programados y retiro en tienda.",
+        "url": "http://localhost:3000/",
+        "telephone": "+54-11-2387-8787",
+        "email": "bakery@gmail.com",
+        "priceRange": "$$",
+        "sameAs": ["https://instagram.com/astridmata"],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Corrientes 1420",
+          "addressLocality": "Buenos Aires",
+          "addressRegion": "CABA",
+          "postalCode": "C1043",
+          "addressCountry": "AR"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:30",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "08:00",
+            "closes": "15:00"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="min-h-screen bg-[radial-gradient(circle_at_85%_8%,rgba(220,157,103,0.24),transparent_28%),radial-gradient(circle_at_12%_14%,rgba(191,212,199,0.35),transparent_35%),#faf2e8] font-[Manrope] text-[#1e1f1f]">
+    <a href="#contenido" class="sr-only rounded-md bg-white px-3 py-2 focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]">
+      Saltar al contenido principal
+    </a>
+
+    <header class="sticky top-0 z-40 border-b border-[#e7d9c8] bg-[#faf2e8]/90 backdrop-blur-md">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+        <p class="text-2xl font-semibold tracking-tight text-[#2f5e4a]">Bakery</p>
+        <nav aria-label="Navegacion principal" class="hidden items-center gap-6 md:flex">
+          <a class="rounded-sm text-sm font-semibold text-[#2c2d2d] transition hover:text-[#2f5e4a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]" href="#inicio">Inicio</a>
+          <a class="rounded-sm text-sm font-semibold text-[#2c2d2d] transition hover:text-[#2f5e4a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]" href="#pilares">Pilares</a>
+          <a class="rounded-sm text-sm font-semibold text-[#2c2d2d] transition hover:text-[#2f5e4a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]" href="#ubicacion">Ubicacion</a>
+          <a class="rounded-sm text-sm font-semibold text-[#2c2d2d] transition hover:text-[#2f5e4a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]" href="#contacto">Contacto</a>
+        </nav>
+        <a
+          href="order.html"
+          class="rounded-full bg-[#2f5e4a] px-5 py-2 text-sm font-bold text-white transition hover:bg-[#244837] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]"
+        >
+          Pedir ahora
+        </a>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section id="inicio" class="mx-auto grid max-w-6xl gap-10 px-4 pb-16 pt-14 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-16 lg:pt-20">
+        <div>
+          <p class="mb-4 inline-flex rounded-full bg-[#bfd4c7] px-4 py-1 text-sm font-semibold text-[#1c4a38]">
+            Panaderia en Buenos Aires
+          </p>
+          <h1 class="max-w-xl font-[Cormorant_Garamond] text-5xl leading-[0.98] font-semibold text-[#1f2823] sm:text-6xl">
+            Bakery, el mejor pan de la ciudad.
+          </h1>
+          <p class="mt-6 max-w-xl text-base text-[#313332] sm:text-lg">
+            Horneamos en pequenos lotes con masa madre y fermentacion lenta para lograr sabor autentico.
+            Programa tu encargo con antelacion y retira fresco en nuestro local de Buenos Aires.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a
+              href="order.html"
+              class="rounded-full bg-[#2f5e4a] px-6 py-3 text-sm font-extrabold uppercase tracking-wide text-white transition hover:bg-[#244837] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]"
+            >
+              Ir al formulario
+            </a>
+            <a
+              href="#ubicacion"
+              class="rounded-full border border-[#2f5e4a] px-6 py-3 text-sm font-bold uppercase tracking-wide text-[#2f5e4a] transition hover:bg-[#eaf3ee] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]"
+            >
+              Ver horarios
+            </a>
+          </div>
+        </div>
+
+        <figure class="relative">
+          <img
+            src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=1100&q=80"
+            alt="Pan de masa madre recien horneado sobre mesa de madera"
+            class="w-full rounded-3xl object-cover shadow-[0_24px_55px_-30px_rgba(30,31,31,0.55)]"
+            loading="lazy"
+          />
+          <figcaption class="absolute -bottom-5 left-5 rounded-2xl bg-white/95 px-4 py-3 text-sm font-semibold text-[#324c3f] shadow-lg">
+            Horneado diario desde las 6:00 AM
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="pilares" class="border-y border-[#eadfce] bg-white/55 py-16">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <h2 class="text-center font-[Cormorant_Garamond] text-4xl font-semibold text-[#23352c] sm:text-5xl">Nuestros pilares</h2>
+          <p class="mx-auto mt-3 max-w-2xl text-center text-[#4c4f4d]">
+            Pan artesanal, ingredientes de temporada y un servicio cercano para tus encargos especiales.
+          </p>
+          <div class="mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+            <article class="rounded-3xl border border-[#efe4d3] bg-[#fff9f3] p-6 shadow-sm">
+              <h3 class="font-[Cormorant_Garamond] text-3xl font-semibold text-[#2c4a3b]">🥖 Pan artesanal</h3>
+              <p class="mt-3 text-sm leading-6 text-[#3a3c3b]">
+                Fermentaciones largas y horneado por tandas para textura crujiente y miga suave.
+              </p>
+            </article>
+            <article class="rounded-3xl border border-[#d6e4db] bg-[#f2fbf6] p-6 shadow-sm">
+              <h3 class="font-[Cormorant_Garamond] text-3xl font-semibold text-[#2c4a3b]">🌿 Ingredientes frescos</h3>
+              <p class="mt-3 text-sm leading-6 text-[#3a3c3b]">
+                Harinas seleccionadas, manteca de calidad y materias primas locales sin atajos.
+              </p>
+            </article>
+            <article class="rounded-3xl border border-[#efe4d3] bg-[#fff9f3] p-6 shadow-sm">
+              <h3 class="font-[Cormorant_Garamond] text-3xl font-semibold text-[#2c4a3b]">📦 Pedidos programados</h3>
+              <p class="mt-3 text-sm leading-6 text-[#3a3c3b]">
+                Encarga con 3 dias de anticipacion y elige la franja horaria que mejor te funciona.
+              </p>
+            </article>
+            <article class="rounded-3xl border border-[#d6e4db] bg-[#f2fbf6] p-6 shadow-sm">
+              <h3 class="font-[Cormorant_Garamond] text-3xl font-semibold text-[#2c4a3b]">💬 Atencion personalizada</h3>
+              <p class="mt-3 text-sm leading-6 text-[#3a3c3b]">
+                Te ayudamos a ajustar cantidades, variedades y notas de alergias en cada solicitud.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="ubicacion" class="mx-auto grid max-w-6xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:gap-14">
+        <article class="rounded-3xl border border-[#e5d7c5] bg-[#fffaf4] p-8 shadow-sm">
+          <h2 class="font-[Cormorant_Garamond] text-4xl font-semibold text-[#24372d] sm:text-5xl">Ubicacion y horarios</h2>
+          <p class="mt-4 text-[#3f4341]">
+            Estamos en Buenos Aires, con retiro en tienda y cobertura cercana para entregas coordinadas.
+          </p>
+          <dl class="mt-6 space-y-3 text-sm">
+            <div>
+              <dt class="font-bold text-[#2f5e4a]">Direccion</dt>
+              <dd>Av. Corrientes 1420, CABA</dd>
+            </div>
+            <div>
+              <dt class="font-bold text-[#2f5e4a]">Horarios</dt>
+              <dd>Lunes a viernes 07:30 - 20:00 | Sabado 08:00 - 15:00</dd>
+            </div>
+            <div>
+              <dt class="font-bold text-[#2f5e4a]">Telefono / WhatsApp</dt>
+              <dd>
+                <a class="rounded-sm underline decoration-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]" href="tel:+541123878787">11 2387 8787</a>
+              </dd>
+            </div>
+            <div>
+              <dt class="font-bold text-[#2f5e4a]">Email</dt>
+              <dd>
+                <a class="rounded-sm underline decoration-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]" href="mailto:bakery@gmail.com">bakery@gmail.com</a>
+              </dd>
+            </div>
+          </dl>
+          <p class="mt-6 text-sm text-[#3f4341]">
+            Para encargos grandes recomendamos confirmar disponibilidad con al menos 72 horas de antelacion.
+          </p>
+        </article>
+
+        <aside class="rounded-3xl bg-[#2f5e4a] p-8 text-white shadow-[0_20px_55px_-35px_rgba(37,72,55,0.9)]">
+          <h2 class="font-[Cormorant_Garamond] text-4xl font-semibold sm:text-5xl">Encarga en minutos</h2>
+          <p class="mt-4 max-w-md text-sm leading-6 text-[#e7f4ed]">
+            Usa nuestro formulario para dejarnos tu solicitud de pedido, horario y preferencias especiales.
+            Responderemos para confirmar disponibilidad y detalles finales.
+          </p>
+          <a
+            href="order.html"
+            class="mt-7 inline-flex rounded-full bg-[#f2cf95] px-6 py-3 text-sm font-extrabold uppercase tracking-wide text-[#273a30] transition hover:bg-[#ffe0ab] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f2cf95]"
+          >
+            Abrir formulario
+          </a>
+        </aside>
+      </section>
+    </main>
+
+    <footer id="contacto" class="border-t border-[#e6d9c9] bg-[#f6ecdf]">
+      <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 text-sm sm:px-6 md:flex-row md:items-center md:justify-between">
+        <div>
+          <p class="text-xl font-bold text-[#234234]">Bakery</p>
+          <p class="mt-1 text-[#414441]">Panaderia artesanal en Buenos Aires</p>
+        </div>
+        <div class="flex flex-col gap-1 text-[#323534]">
+          <a class="rounded-sm underline decoration-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]" href="mailto:bakery@gmail.com">bakery@gmail.com</a>
+          <a class="rounded-sm underline decoration-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f5e4a]" href="https://instagram.com/astridmata" target="_blank" rel="noopener noreferrer">Instagram @astridmata</a>
+        </div>
+        <p class="text-[#414441]">© 2026 Bakery. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+  </body>
+</html>
